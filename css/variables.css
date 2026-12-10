@@ -1,0 +1,17 @@
+/* =========================
+   IDENTIDADE VISUAL
+========================= */
+
+:root {
+  /* Cores principais */
+  --color-primary: #102b50;
+  --color-accent: #e53945;
+
+  /* Cores de fundo */
+  --color-background: #f4f7fb;
+  --color-white: #ffffff;
+  --color-light-blue: #dce7f3;
+
+  /* Cores de texto */
+  --color-text: #263445;
+}

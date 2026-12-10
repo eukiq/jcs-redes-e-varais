@@ -1,0 +1,20 @@
+/* =========================
+   CONFIGURAÇÕES GERAIS
+========================= */
+
+body {
+  background-color: var(--color-background);
+  font-family: "Inter", sans-serif;
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+/* =========================
+   TÍTULOS
+========================= */
+
+h1,
+h2,
+h3 {
+  font-weight: 700;
+}
