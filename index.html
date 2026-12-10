@@ -1,19 +1,27 @@
+```html
 <!doctype html>
 <html lang="pt-BR">
   <head>
+    <!-- Define a codificação de caracteres para suportar acentos e caracteres especiais -->
     <meta charset="UTF-8" />
+
+    <!-- Configura a largura da página conforme a tela do dispositivo -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+    <!-- Descrição exibida pelos mecanismos de busca nos resultados de pesquisa -->
     <meta
       name="description"
       content="JCS Redes de Proteção e Varais. Segurança, qualidade e praticidade para sua casa."
     />
 
+    <!-- Título exibido na aba do navegador -->
     <title>JCS | Redes de Proteção e Varais</title>
 
+    <!-- Estabelece conexões antecipadas com o Google Fonts para melhorar o carregamento das fontes -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
+    <!-- Carregamento dos arquivos CSS separados por responsabilidade -->
     <link rel="stylesheet" href="css/reset.css" />
     <link rel="stylesheet" href="css/variables.css" />
     <link rel="stylesheet" href="css/base.css" />
@@ -21,11 +29,18 @@
     <link rel="stylesheet" href="css/layout.css" />
     <link rel="stylesheet" href="css/responsividade.css" />
   </head>
+
   <body>
+    <!-- ========================================
+         CABEÇALHO E NAVEGAÇÃO
+    ======================================== -->
     <header>
+      <!-- Navegação principal do site -->
       <nav aria-label="Navegação principal">
+        <!-- Logotipo da empresa -->
         <img src="assets/logo/jcs.png" alt="JCS Redes de Proteção e Varais" />
 
+        <!-- Links de navegação que direcionam para as seções da página -->
         <ul>
           <li><a href="#inicio">Início</a></li>
           <li><a href="#servicos">Serviços</a></li>
@@ -36,30 +51,48 @@
           <li><a href="#contato">Contato</a></li>
         </ul>
 
+        <!-- CTA (Call to Action): direciona o visitante para a seção de contato -->
         <a href="#contato" class="btn-primary">Solicite seu orçamento</a>
       </nav>
     </header>
 
+    <!-- ========================================
+         CONTEÚDO PRINCIPAL
+    ======================================== -->
     <main>
+      <!-- ========================================
+           SEÇÃO INICIAL / HERO
+      ======================================== -->
       <section id="inicio">
+        <!-- Título principal da página -->
         <h1>Proteção e segurança para quem você ama.</h1>
+
+        <!-- Apresentação resumida dos serviços da empresa -->
         <p>
           Instalamos redes de proteção e varais com qualidade, segurança e
           compromisso para sua casa.
         </p>
+
+        <!-- Botão principal para solicitar um orçamento -->
         <a href="#contato" class="btn-primary">Solicite seu orçamento</a>
       </section>
 
+      <!-- ========================================
+           SEÇÃO DE SERVIÇOS
+      ======================================== -->
       <section id="servicos">
+        <!-- Título e apresentação da seção -->
         <h2>Nossos serviços</h2>
         <p>
           Conheça nossas soluções para trazer mais segurança e praticidade para
           o seu lar ou ambiente de trabalho.
         </p>
 
+        <!-- Container externo responsável por delimitar a área do carrossel -->
         <div class="services-carousel">
+          <!-- Trilha que agrupa os cards e será movimentada pelo JavaScript -->
           <div class="services-track">
-            <!-- Redes para sacadas -->
+            <!-- Card: redes de proteção para sacadas -->
             <article class="service-card">
               <img
                 src="assets/images/servico-sacada.png"
@@ -73,7 +106,7 @@
               </p>
             </article>
 
-            <!-- Redes para piscinas -->
+            <!-- Card: redes de proteção para piscinas -->
             <article class="service-card">
               <img
                 src="assets/images/servico-piscina.png"
@@ -86,7 +119,7 @@
               </p>
             </article>
 
-            <!-- Redes para áreas de lazer -->
+            <!-- Card: redes de proteção para áreas de lazer -->
             <article class="service-card">
               <img
                 src="assets/images/servico-lazer.png"
@@ -99,7 +132,7 @@
               </p>
             </article>
 
-            <!-- Redes para escadas -->
+            <!-- Card: redes de proteção para escadas -->
             <article class="service-card">
               <img
                 src="assets/images/servico-escada.png"
@@ -112,7 +145,7 @@
               </p>
             </article>
 
-            <!-- Redes para janelas e portas -->
+            <!-- Card: redes de proteção para janelas e portas -->
             <article class="service-card">
               <img
                 src="assets/images/servico-janelas.png"
@@ -125,7 +158,7 @@
               </p>
             </article>
 
-            <!-- Varais personalizados -->
+            <!-- Card: varais personalizados -->
             <article class="service-card">
               <img
                 src="assets/images/servico-varal.png"
@@ -140,26 +173,37 @@
           </div>
         </div>
 
+        <!-- Controles responsáveis pela navegação entre os cards do carrossel -->
         <div class="carousel-controls">
+          <!-- Botão para retornar ao serviço anterior -->
           <button class="carousel-btn prev" aria-label="Serviço anterior">
             &#10094;
           </button>
 
+          <!-- Botão para avançar para o próximo serviço -->
           <button class="carousel-btn next" aria-label="Próximo serviço">
             &#10095;
           </button>
         </div>
       </section>
 
+      <!-- ========================================
+           SEÇÃO SOBRE A EMPRESA
+      ======================================== -->
       <section id="sobre-nos">
+        <!-- Container que agrupa os textos institucionais -->
         <div class="sobre-conteudo">
           <h2>Sobre nós</h2>
+
+          <!-- Apresentação da empresa e de sua proposta -->
           <p>
             A JCS Redes de Proteção e Varais nasceu com o propósito de levar
             mais segurança, tranquilidade e praticidade para famílias,
             condomínios e empresas. Acreditamos que proteger quem amamos é
             essencial para aproveitar cada ambiente com liberdade e confiança.
           </p>
+
+          <!-- Experiência, qualificação e especialidades da empresa -->
           <p>
             Com anos de experiência no mercado, contamos com profissionais
             qualificados e comprometidos em oferecer soluções de qualidade,
@@ -168,6 +212,8 @@
             varais, trabalhando com materiais selecionados e atenção a cada
             detalhe.
           </p>
+
+          <!-- Missão e compromisso com os clientes -->
           <p>
             Mais do que realizar instalações, buscamos construir relações de
             confiança, oferecendo um atendimento próximo, responsável e dedicado
@@ -177,19 +223,27 @@
           </p>
         </div>
 
+        <!-- Imagem ilustrativa que acompanha a apresentação institucional -->
         <img src="assets/images/familia.png" alt="Família feliz em casa" />
       </section>
 
+      <!-- ========================================
+           SEÇÃO DE DIFERENCIAIS
+      ======================================== -->
       <section id="diferenciais">
+        <!-- Título e introdução dos diferenciais da empresa -->
         <h2>Por que escolher a JCS?</h2>
         <p>
           Conheça os diferenciais que fazem da JCS uma parceira de confiança na
           instalação de redes de proteção e varais.
         </p>
 
+        <!-- Grid que organiza os cards de diferenciais -->
         <div class="differentials-grid">
+          <!-- Diferencial: qualidade dos produtos -->
           <article class="card">
             <div class="differential-icon">
+              <!-- Ícone fornecido pela biblioteca Lucide -->
               <i data-lucide="badge-check"></i>
             </div>
             <h3>Produtos certificados</h3>
@@ -200,6 +254,7 @@
             </p>
           </article>
 
+          <!-- Diferencial: qualidade da instalação -->
           <article class="card">
             <div class="differential-icon">
               <i data-lucide="hard-hat"></i>
@@ -212,6 +267,7 @@
             </p>
           </article>
 
+          <!-- Diferencial: suporte após a instalação -->
           <article class="card">
             <div class="differential-icon">
               <i data-lucide="shield-check"></i>
@@ -223,6 +279,7 @@
             </p>
           </article>
 
+          <!-- Diferencial: relacionamento com o cliente -->
           <article class="card">
             <div class="differential-icon">
               <i data-lucide="headset"></i>
@@ -237,15 +294,22 @@
         </div>
       </section>
 
+      <!-- ========================================
+           SEÇÃO DE TRABALHOS REALIZADOS / GALERIA
+      ======================================== -->
       <section id="trabalhos-realizados">
+        <!-- Apresentação da galeria de trabalhos -->
         <h2>Trabalhos realizados</h2>
         <p>
           Confira alguns dos nossos trabalhos anteriores e veja como podemos
           ajudar a proteger sua casa.
         </p>
 
+        <!-- Container externo que delimita a área da galeria -->
         <div class="gallery-container">
+          <!-- Trilha que agrupa as imagens da galeria -->
           <div class="gallery-track">
+            <!-- Imagem 01: instalação de varal -->
             <div class="gallery-item">
               <img
                 src="assets/images/gallery1.png"
@@ -253,6 +317,7 @@
               />
             </div>
 
+            <!-- Imagem 02: instalação de varal -->
             <div class="gallery-item">
               <img
                 src="assets/images/gallery2.png"
@@ -260,6 +325,7 @@
               />
             </div>
 
+            <!-- Imagem 03: instalação de rede de proteção -->
             <div class="gallery-item">
               <img
                 src="assets/images/gallery3.png"
@@ -267,6 +333,7 @@
               />
             </div>
 
+            <!-- Imagem 04: instalação de varal com profissional em atividade -->
             <div class="gallery-item">
               <img
                 src="assets/images/gallery4.png"
@@ -274,6 +341,7 @@
               />
             </div>
 
+            <!-- Imagem 05: rede de proteção em área de lazer -->
             <div class="gallery-item">
               <img
                 src="assets/images/gallery5.png"
@@ -281,6 +349,7 @@
               />
             </div>
 
+            <!-- Imagem 06: instalação de varal em lavanderia -->
             <div class="gallery-item">
               <img
                 src="assets/images/gallery6.png"
@@ -288,6 +357,7 @@
               />
             </div>
 
+            <!-- Imagem 07: instalação de rede com profissional em atividade -->
             <div class="gallery-item">
               <img
                 src="assets/images/gallery7.png"
@@ -295,6 +365,7 @@
               />
             </div>
 
+            <!-- Imagem 08: rede de proteção em sacada -->
             <div class="gallery-item">
               <img
                 src="assets/images/gallery8.png"
@@ -302,6 +373,7 @@
               />
             </div>
 
+            <!-- Imagem 09: rede de proteção em janela -->
             <div class="gallery-item">
               <img
                 src="assets/images/gallery9.png"
@@ -312,7 +384,11 @@
         </div>
       </section>
 
+      <!-- ========================================
+           SEÇÃO DE DEPOIMENTOS
+      ======================================== -->
       <section id="depoimentos">
+        <!-- Título e apresentação dos depoimentos de clientes -->
         <h2>O que nossos clientes dizem</h2>
 
         <p>
@@ -320,7 +396,9 @@
           compartilhou sua satisfação.
         </p>
 
+        <!-- Container externo do carrossel de depoimentos -->
         <div class="testimonials-carousel">
+          <!-- Botão para navegar até o depoimento anterior -->
           <button
             class="testimonial-arrow prev"
             aria-label="Depoimento anterior"
@@ -328,9 +406,13 @@
             &#10094;
           </button>
 
+          <!-- Área que delimita visualmente os depoimentos -->
           <div class="testimonials-container">
+            <!-- Trilha que agrupa os cards e será controlada pelo JavaScript -->
             <div class="testimonials-track">
+              <!-- Depoimento 01 -->
               <article class="testimonial-card">
+                <!-- Avaliação visual de cinco estrelas -->
                 <div
                   class="testimonial-stars"
                   aria-label="Avaliação de 5 estrelas"
@@ -346,6 +428,7 @@
                 <h3>Thais Freitas</h3>
               </article>
 
+              <!-- Depoimento 02 -->
               <article class="testimonial-card">
                 <div
                   class="testimonial-stars"
@@ -360,6 +443,7 @@
                 <h3>Joana Rodrigues</h3>
               </article>
 
+              <!-- Depoimento 03 -->
               <article class="testimonial-card">
                 <div
                   class="testimonial-stars"
@@ -374,6 +458,7 @@
                 <h3>Maria da Conceição Pereira</h3>
               </article>
 
+              <!-- Depoimento 04 -->
               <article class="testimonial-card">
                 <div
                   class="testimonial-stars"
@@ -388,6 +473,7 @@
                 <h3>Eder Guedes</h3>
               </article>
 
+              <!-- Depoimento 05 -->
               <article class="testimonial-card">
                 <div
                   class="testimonial-stars"
@@ -404,6 +490,7 @@
             </div>
           </div>
 
+          <!-- Botão para avançar até o próximo depoimento -->
           <button
             class="testimonial-arrow next"
             aria-label="Próximo depoimento"
@@ -412,9 +499,11 @@
           </button>
         </div>
 
+        <!-- Área complementar com link para avaliações externas -->
         <div class="google-reviews">
           <h3>Quer conhecer mais opiniões?</h3>
 
+          <!-- Abre as avaliações da empresa no Google em uma nova aba -->
           <a
             href="https://www.google.com/search?q=jcs+redes+de+prote%C3%A7%C3%A3o#lrd=0x94ce6719b37588b5:0x84a6368b3d82f196,1,,,,"
             target="_blank"
@@ -426,35 +515,46 @@
         </div>
       </section>
 
+      <!-- ========================================
+           SEÇÃO DE ATENDIMENTO / ÁREA DE COBERTURA
+      ======================================== -->
       <section id="atendimento">
+        <!-- Container que agrupa as informações sobre as regiões atendidas -->
         <div class="attendance-content">
+          <!-- Identificação visual da seção -->
           <span class="section-tag">Nossa área de cobertura</span>
 
           <h2>Levamos proteção até você.</h2>
 
+          <!-- Apresentação das regiões onde a empresa realiza atendimentos -->
           <p>
             Atendemos São Paulo, Grande São Paulo e Litoral, oferecendo soluções
             em redes de proteção e varais com qualidade, segurança e instalação
             profissional.
           </p>
 
+          <!-- Cards que destacam as regiões atendidas -->
           <div class="attendance-regions">
+            <!-- Região: capital paulista -->
             <div class="region-card">
               <h3>São Paulo</h3>
               <span>Capital</span>
             </div>
 
+            <!-- Região: grande São Paulo -->
             <div class="region-card">
               <h3>Grande São Paulo</h3>
               <span>Região metropolitana</span>
             </div>
 
+            <!-- Região: litoral -->
             <div class="region-card">
               <h3>Litoral</h3>
               <span>Região litorânea</span>
             </div>
           </div>
 
+          <!-- Orientação para clientes de regiões não listadas -->
           <p class="attendance-note">
             Sua região não está na lista? Entre em contato e consulte a
             disponibilidade de atendimento.
@@ -462,18 +562,27 @@
         </div>
       </section>
 
+      <!-- ========================================
+           SEÇÃO DE CONTATO
+      ======================================== -->
       <section id="contato">
+        <!-- Container principal que organiza informações e formulário -->
         <div class="contact-container">
+          <!-- Informações comerciais e botão de contato -->
           <div class="contact-info">
+            <!-- Identificação visual da seção -->
             <span class="section-tag">Fale com a JCS</span>
 
             <h2>Vamos encontrar a solução ideal para você</h2>
 
+            <!-- Texto de apresentação do atendimento -->
             <p>
               Precisa instalar redes de proteção ou procura um varal
               personalizado? Nossa equipe está pronta para ajudar. Entre em
               contato e solicite seu orçamento.
             </p>
+
+            <!-- Link direto para iniciar uma conversa pelo WhatsApp -->
             <a
               class="btn-primary"
               href="https://api.whatsapp.com/send/?phone=5511948705058&text=Ol%C3%A1%2C+acabei+de+vir+do+site+JCS+Redes+de+Prote%C3%A7%C3%A3o+e+Varais+&type=phone_number&app_absent=0"
@@ -483,6 +592,7 @@
               Contato pelo WhatsApp
             </a>
 
+            <!-- Lista de benefícios e características do atendimento -->
             <div class="contact-benefits">
               <div class="contact-benefit">
                 <span>01</span>
@@ -501,8 +611,14 @@
             </div>
           </div>
 
+          <!-- Formulário responsável por coletar os dados dos clientes -->
           <div class="contact-form">
+            <!--
+              O atributo action define o destino dos dados.
+              O método POST envia as informações ao serviço Formspree.
+            -->
             <form action="https://formspree.io/f/xjyrgapa" method="POST">
+              <!-- Campo para identificação do cliente -->
               <label for="name">Nome:</label>
               <input
                 type="text"
@@ -512,6 +628,7 @@
                 required
               />
 
+              <!-- Campo para telefone ou WhatsApp -->
               <label for="phone">Telefone / WhatsApp:</label>
               <input
                 type="tel"
@@ -521,6 +638,7 @@
                 required
               />
 
+              <!-- Campo para endereço de e-mail -->
               <label for="email">E-mail:</label>
               <input
                 type="email"
@@ -530,6 +648,7 @@
                 required
               />
 
+              <!-- Lista de opções para identificar o serviço desejado -->
               <label for="service">Serviço desejado:</label>
               <select id="service" name="service" required>
                 <option value="" disabled selected>Selecione um serviço</option>
@@ -540,6 +659,7 @@
                 <option value="Outro">Outro</option>
               </select>
 
+              <!-- Campo para o cliente descrever sua solicitação -->
               <label for="message">Mensagem:</label>
               <textarea
                 id="message"
@@ -549,6 +669,7 @@
                 required
               ></textarea>
 
+              <!-- Envia os dados preenchidos para o Formspree -->
               <button type="submit">Enviar</button>
             </form>
           </div>
@@ -556,8 +677,13 @@
       </section>
     </main>
 
+    <!-- ========================================
+         RODAPÉ
+    ======================================== -->
     <footer>
+      <!-- Container que organiza as informações do rodapé em colunas -->
       <div class="footer-container">
+        <!-- Identidade visual e descrição da empresa -->
         <div class="footer-brand">
           <img src="assets/logo/jcs.png" alt="JCS Redes de Proteção e Varais" />
 
@@ -567,6 +693,7 @@
           </p>
         </div>
 
+        <!-- Links para navegação interna do site -->
         <div class="footer-links">
           <h3>Navegação</h3>
           <a href="#inicio">Início</a>
@@ -577,14 +704,18 @@
           <a href="#depoimentos">Depoimentos</a>
         </div>
 
+        <!-- Atalhos para as categorias de serviços -->
         <div class="footer-services">
           <h3>Nossos serviços</h3>
           <a href="#servicos">Redes de proteção</a>
           <a href="#servicos">Varais personalizados</a>
         </div>
 
+        <!-- Informações e canais de contato da empresa -->
         <div class="footer-contact">
           <h3>Fale conosco</h3>
+
+          <!-- Link direto para contato pelo WhatsApp -->
           <a
             href="https://api.whatsapp.com/send/?phone=5511948705058&text=Ol%C3%A1%2C+acabei+de+vir+do+site+JCS+Redes+de+Prote%C3%A7%C3%A3o+e+Varais+&type=phone_number&app_absent=0"
             target="_blank"
@@ -592,15 +723,19 @@
           >
             WhatsApp
           </a>
+
+          <!-- Endereço comercial da empresa -->
           <p>
             R. Dr. Campos Moura, 307 - Sl 21 - Artur Alvim, São Paulo - SP,
             03568-010
           </p>
 
+          <!-- Telefone para contato -->
           <p>(11)94870-5058</p>
         </div>
       </div>
 
+      <!-- Faixa inferior com informações de direitos autorais -->
       <div class="footer-bottom">
         <p>
           &copy; 2026 JCS Redes de Proteção e Varais. Todos os direitos
@@ -609,13 +744,26 @@
       </div>
     </footer>
 
+    <!-- ========================================
+         BIBLIOTECAS E ARQUIVOS JAVASCRIPT
+    ======================================== -->
+
+    <!-- Biblioteca Lucide: disponibiliza os ícones utilizados no HTML -->
     <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Inicializa e renderiza os ícones Lucide encontrados na página -->
     <script>
       lucide.createIcons();
     </script>
 
+    <!-- JavaScript principal: funcionalidades gerais e carrossel de serviços -->
     <script src="js/main.js"></script>
+
+    <!-- JavaScript responsável pela navegação dos depoimentos -->
     <script src="js/testimonials.js"></script>
+
+    <!-- JavaScript responsável pela funcionalidade da galeria de trabalhos -->
     <script src="js/gallery.js"></script>
   </body>
 </html>
+```
