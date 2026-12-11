@@ -62,13 +62,21 @@ nav .btn-primary {
 #inicio {
   padding: 100px 5%;
   text-align: center;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+    url("../assets/images/banner-jcs.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 #inicio h1 {
-  font-size: 48px;
+  font-size: 50px;
   font-weight: 700;
   max-width: 800px;
   margin: 0 auto 24px;
+  color: #fffdff;
 }
 
 #inicio p {
@@ -76,6 +84,7 @@ nav .btn-primary {
   max-width: 600px;
   margin: 0 auto 32px;
   line-height: 1.6;
+  color: #ffffff;
 }
 
 #inicio a.btn-primary {
@@ -352,7 +361,7 @@ nav .btn-primary {
 
   background: rgba(255, 255, 255, 0.25);
   border: 1px solid rgba(255, 255, 255, 0.85);
-  border-radius: 20px;
+  border-radius: 0px;
 
   backdrop-filter: blur(24px);
   -webkit-backdrop-filter: blur(24px);
@@ -402,7 +411,7 @@ nav .btn-primary {
 #contato select {
   padding: 10px;
   border: 1px solid #cbd5e1;
-  border-radius: 8px;
+  border-radius: 12px;
   font-family: inherit;
   font-size: 15px;
   outline: none;
@@ -420,7 +429,7 @@ nav .btn-primary {
   color: var(--color-white);
   padding: 14px;
   border: none;
-  border-radius: 8px;
+  border-radius: 12x;
   font-size: 16px;
   font-weight: 600;
   cursor: pointer;
@@ -597,8 +606,9 @@ footer {
   gap: 20px;
   text-align: left;
 
-  background-color: #3b5671;
+  background-color: #66788b;
   border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0;
 }
 
 .testimonial-card p {
@@ -614,7 +624,7 @@ footer {
 }
 
 .testimonial-stars {
-  color: #f4b400;
+  color: #f4e400;
   font-size: 1.2rem;
   letter-spacing: 3px;
   text-align: center;
@@ -633,9 +643,9 @@ footer {
   width: 44px;
   height: 44px;
 
-  border: none;
+  border: 0;
   border-radius: 50%;
-  background-color: #e53945;
+  background-color: #486270;
   color: #fff;
 
   font-size: 1.2rem;
@@ -644,7 +654,7 @@ footer {
 }
 
 .testimonial-arrow:hover {
-  background-color: #c92e39;
+  background-color: #98a5dd;
 }
 
 /* =========================
@@ -698,7 +708,7 @@ footer {
 
   background-color: rgba(255, 255, 255, 0.09);
   border: 1px solid rgba(255, 255, 255, 0.2);
-  border-radius: 12px;
+  border-radius: 1px;
 
   backdrop-filter: blur(8px);
 
@@ -744,7 +754,7 @@ footer {
   text-align: center;
 
   background-color: #f4f7fb;
-  border-radius: 12px;
+  border-radius: 1px;
 }
 
 .google-reviews h3 {
@@ -757,12 +767,12 @@ footer {
   display: inline-block;
   padding: 14px 24px;
 
-  background-color: #e53945;
+  background-color: #1557a3;
   color: #fff;
 
   text-decoration: none;
   font-weight: 600;
-  border-radius: 8px;
+  border-radius: 0;
 
   transition:
     background-color 0.3s ease,
@@ -770,6 +780,6 @@ footer {
 }
 
 .google-reviews-btn:hover {
-  background-color: #c92e39;
+  background-color: #150958;
   transform: translateY(-2px);
 }
